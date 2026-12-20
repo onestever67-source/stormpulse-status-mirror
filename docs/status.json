@@ -2,15 +2,15 @@
   "schemaVersion": "stormpulse-status/v1",
   "readOnly": true,
   "version": "2.0.3+interface.3",
-  "generatedAt": "2026-12-20T18:54:33.000Z",
+  "generatedAt": "2026-12-20T22:10:17.000Z",
   "location": {
     "name": "Рівне",
     "timeZone": "Europe/Kyiv"
   },
   "ready": true,
   "lastSuccessfulServerCycle": {
-    "startedAt": "2026-12-20T18:50:04.000Z",
-    "completedAt": "2026-12-20T18:50:04.000Z",
+    "startedAt": "2026-12-20T22:10:04.000Z",
+    "completedAt": "2026-12-20T22:10:04.000Z",
     "status": "degraded",
     "trigger": "scheduled",
     "scheduler": "alarm",
@@ -22,8 +22,8 @@
   },
   "server": {
     "currentCycle": {
-      "startedAt": "2026-12-20T18:50:04.000Z",
-      "completedAt": "2026-12-20T18:50:04.000Z",
+      "startedAt": "2026-12-20T22:10:04.000Z",
+      "completedAt": "2026-12-20T22:10:04.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -34,8 +34,8 @@
       }
     },
     "lastScheduledCycle": {
-      "startedAt": "2026-12-20T18:50:04.000Z",
-      "completedAt": "2026-12-20T18:50:04.000Z",
+      "startedAt": "2026-12-20T22:10:04.000Z",
+      "completedAt": "2026-12-20T22:10:04.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -47,7 +47,7 @@
     },
     "monitor": {
       "enabled": true,
-      "nextCycleAt": "2026-12-20T19:00:04.000Z",
+      "nextCycleAt": "2026-12-20T22:20:04.000Z",
       "intervalMinutes": 10
     }
   },
@@ -70,7 +70,7 @@
       "kind": "none",
       "text": "Без суттєвих змін від попереднього циклу"
     },
-    "updatedAt": 1797792604,
+    "updatedAt": 1797804604,
     "source": {
       "cause": "none",
       "nearTerm": "no_clear_signal",
@@ -78,11 +78,11 @@
     }
   },
   "conclusion": {
-    "updatedAt": "2026-12-20T18:50:04.000Z",
-    "observedAt": "2026-12-20T18:50:04.000Z",
-    "generatedAt": "2026-12-20T18:50:04.000Z",
-    "publishedAt": "2026-12-20T18:50:04.000Z",
-    "validUntil": "2026-12-20T19:30:04.000Z",
+    "updatedAt": "2026-12-20T22:10:04.000Z",
+    "observedAt": "2026-12-20T22:10:04.000Z",
+    "generatedAt": "2026-12-20T22:10:04.000Z",
+    "publishedAt": "2026-12-20T22:10:04.000Z",
+    "validUntil": "2026-12-20T22:50:04.000Z",
     "level": "low",
     "title": "Чітких ознак наближення грози поки немає",
     "nearestThreeHours": {
@@ -129,7 +129,7 @@
     "sourceStatus": "partial",
     "sourceFresh": true,
     "complete": false,
-    "checkedAt": "2026-12-20T18:50:04.000Z",
+    "checkedAt": "2026-12-20T22:10:04.000Z",
     "dataUpdatedAt": null,
     "counts": {
       "active": 0,
@@ -147,7 +147,7 @@
         "name": "DWD ICON",
         "family": "DWD",
         "status": "ok",
-        "checkedAt": "2026-12-20T18:50:04.000Z",
+        "checkedAt": "2026-12-20T22:10:04.000Z",
         "dataUpdatedAt": null,
         "limitation": "Час запуску моделі API не повідомляє; checkedAt — час отримання.",
         "nativeStepHours": 1
@@ -157,7 +157,7 @@
         "name": "NOAA GFS",
         "family": "NOAA",
         "status": "ok",
-        "checkedAt": "2026-12-20T18:50:04.000Z",
+        "checkedAt": "2026-12-20T22:10:04.000Z",
         "dataUpdatedAt": null,
         "limitation": "Час запуску моделі API не повідомляє; checkedAt — час отримання.",
         "nativeStepHours": 1
@@ -167,7 +167,7 @@
         "name": "ECMWF IFS",
         "family": "ECMWF",
         "status": "ok",
-        "checkedAt": "2026-12-20T18:50:04.000Z",
+        "checkedAt": "2026-12-20T22:10:04.000Z",
         "dataUpdatedAt": null,
         "limitation": "Час запуску моделі API не повідомляє; checkedAt — час отримання.",
         "nativeStepHours": 3
@@ -178,7 +178,7 @@
       "name": "Укргідрометцентр",
       "family": null,
       "status": "partial",
-      "checkedAt": "2026-12-20T18:50:04.000Z",
+      "checkedAt": "2026-12-20T22:10:04.000Z",
       "dataUpdatedAt": null,
       "limitation": "MeteoAlarm недоступний; використано резервний текстовий бюлетень. Текстовий бюлетень: час публікації та повнота невідомі. Період/територія витягнуті автоматично; звірте першоджерело. Відсутність збігу не означає відсутності попереджень.",
       "nativeStepHours": null
@@ -188,8 +188,8 @@
       "name": "RainViewer",
       "family": null,
       "status": "partial",
-      "checkedAt": "2026-12-20T18:50:04.000Z",
-      "dataUpdatedAt": "2026-12-20T18:40:00.000Z",
+      "checkedAt": "2026-12-20T22:10:04.000Z",
+      "dataUpdatedAt": "2026-12-20T22:00:00.000Z",
       "limitation": "Час кадру — час створення композиту, не точний час усіх вимірів.",
       "nativeStepHours": null,
       "coverageFraction": 0,
@@ -201,7 +201,7 @@
       "name": "EUMETSAT · супутникові блискавки",
       "family": null,
       "status": "unavailable",
-      "checkedAt": "2026-12-20T18:50:04.000Z",
+      "checkedAt": "2026-12-20T22:10:04.000Z",
       "dataUpdatedAt": null,
       "limitation": "Upstream HTTP 404",
       "nativeStepHours": null,
@@ -218,7 +218,7 @@
       "name": "EUMETSAT · супутниковий nowcast",
       "family": null,
       "status": "unavailable",
-      "checkedAt": "2026-12-20T18:50:04.000Z",
+      "checkedAt": "2026-12-20T22:10:04.000Z",
       "dataUpdatedAt": null,
       "limitation": "Не вдалося перевірити джерело",
       "nativeStepHours": null,
@@ -242,8 +242,8 @@
   },
   "recentErrorsAndDegradations": [
     {
-      "startedAt": "2026-12-20T18:50:04.000Z",
-      "completedAt": "2026-12-20T18:50:04.000Z",
+      "startedAt": "2026-12-20T22:10:04.000Z",
+      "completedAt": "2026-12-20T22:10:04.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -264,7 +264,7 @@
         {
           "source": "rainviewer",
           "status": "partial",
-          "dataUpdatedAt": "2026-12-20T18:40:00.000Z",
+          "dataUpdatedAt": "2026-12-20T22:00:00.000Z",
           "complete": null,
           "coverageFraction": 0
         },
@@ -285,8 +285,8 @@
       ]
     },
     {
-      "startedAt": "2026-12-20T18:40:04.000Z",
-      "completedAt": "2026-12-20T18:40:04.000Z",
+      "startedAt": "2026-12-20T22:00:04.000Z",
+      "completedAt": "2026-12-20T22:00:06.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -307,7 +307,7 @@
         {
           "source": "rainviewer",
           "status": "partial",
-          "dataUpdatedAt": "2026-12-20T18:30:00.000Z",
+          "dataUpdatedAt": "2026-12-20T21:50:00.000Z",
           "complete": null,
           "coverageFraction": 0
         },
@@ -328,8 +328,8 @@
       ]
     },
     {
-      "startedAt": "2026-12-20T18:30:04.000Z",
-      "completedAt": "2026-12-20T18:30:05.000Z",
+      "startedAt": "2026-12-20T21:50:04.000Z",
+      "completedAt": "2026-12-20T21:50:04.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -350,7 +350,7 @@
         {
           "source": "rainviewer",
           "status": "partial",
-          "dataUpdatedAt": "2026-12-20T18:20:00.000Z",
+          "dataUpdatedAt": "2026-12-20T21:40:00.000Z",
           "complete": null,
           "coverageFraction": 0
         },
@@ -371,8 +371,8 @@
       ]
     },
     {
-      "startedAt": "2026-12-20T18:20:04.000Z",
-      "completedAt": "2026-12-20T18:20:04.000Z",
+      "startedAt": "2026-12-20T21:40:04.000Z",
+      "completedAt": "2026-12-20T21:40:04.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -393,7 +393,7 @@
         {
           "source": "rainviewer",
           "status": "partial",
-          "dataUpdatedAt": "2026-12-20T18:10:00.000Z",
+          "dataUpdatedAt": "2026-12-20T21:30:00.000Z",
           "complete": null,
           "coverageFraction": 0
         },
@@ -414,8 +414,8 @@
       ]
     },
     {
-      "startedAt": "2026-12-20T18:10:04.000Z",
-      "completedAt": "2026-12-20T18:10:04.000Z",
+      "startedAt": "2026-12-20T21:30:04.000Z",
+      "completedAt": "2026-12-20T21:30:05.000Z",
       "status": "degraded",
       "trigger": "scheduled",
       "scheduler": "alarm",
@@ -436,7 +436,7 @@
         {
           "source": "rainviewer",
           "status": "partial",
-          "dataUpdatedAt": "2026-12-20T18:00:00.000Z",
+          "dataUpdatedAt": "2026-12-20T21:20:00.000Z",
           "complete": null,
           "coverageFraction": 0
         },
